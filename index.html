@@ -2,103 +2,183 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#eee9df">
-<meta name="description" content="افروز مرعشی؛ کیک‌های دکوراتیو هنری و دست‌ساز در اهواز.">
-<title>افروز مرعشی | کیک‌های دکوراتیو هنری</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26151b">
+<meta name="description" content="افروز مرعشی؛ طراحی و اجرای کیک‌های دکوراتیو هنری در اهواز. هر سفارش، یک اثر منحصربه‌فرد.">
+<title>افروز مرعشی | هنرِ ساختن لحظه‌های شیرین</title>
 <link rel="preconnect" href="https://rtlfonts.com" crossorigin>
-<style>@font-face{font-family:'B Nazanin';src:url('https://rtlfonts.com/fonts/b-nazanin/B-Nazanin_rtlfonts.com.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}button,input,textarea,select{font-family:'B Nazanin',serif!important} .cake-scene{width:min(48vw,550px);aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;box-shadow:0 24px 60px #59452b35;animation:float 7s ease-in-out infinite}.cake-scene:before,.cake-scene .plate,.cake-scene .cake,.cake-scene .art-note{display:none}.cake-scene>img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}@media(max-width:760px){.cake-scene{width:min(85vw,420px)}}
-
-/* Dense spherical photo mosaic */
-.sphere-area{height:clamp(410px,64vw,620px);perspective:1200px;overflow:visible}
-.sphere{width:min(86vw,440px);aspect-ratio:1;transform-style:preserve-3d;will-change:transform;touch-action:pan-y}
-.tile{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;overflow:hidden;border:1px solid rgba(238,233,223,.52);border-radius:2px;background:#51463b;box-shadow:0 1px 5px #0005;backface-visibility:hidden;transform-style:preserve-3d}
-.tile img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.03)}
-@media(max-width:600px){.sphere{width:min(88vw,370px)}.tile{width:38px;height:38px;margin:-19px 0 0 -19px}.sphere-area{height:440px}}
-</style>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://scontent-iad3-1.cdninstagram.com" crossorigin>
 <style>
-h1,h2{font-family:'B Nazanin',serif!important;font-weight:400!important;letter-spacing:0!important}h1 em,h2 em{font-family:'B Nazanin',serif!important;font-style:normal!important;font-weight:400!important}:root{--paper:#eee9df;--ink:#292822;--muted:#797267;--line:#cfc7ba;--rust:#a65c43;--serif:Georgia,serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'B Nazanin',serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.grain{position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}.loader{position:fixed;inset:0;background:#292822;color:var(--paper);z-index:20;display:grid;place-items:center;transition:.8s}.loader.hide{opacity:0;visibility:hidden}.loader strong{font:clamp(3rem,10vw,7rem) var(--serif);direction:ltr;display:block}.loader small{font:10px 'DM Sans';letter-spacing:.25em;color:#c5b9a8}header{height:78px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:3}.brand{display:flex;align-items:center;gap:12px}.mark{width:32px;height:32px;border:1px solid;border-radius:50%;display:grid;place-items:center;font:18px var(--serif)}.brandname{font:18px var(--serif);direction:ltr}.nav{display:flex;gap:32px;font-size:12px;color:#625d54}.nav a:last-child{border-bottom:1px solid;padding-bottom:6px}.menu{display:none;background:none;border:0;font-size:24px}.hero{min-height:calc(100svh - 78px);padding:7vh 8vw 5vh;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:3vw;position:relative}.eyebrow,.kicker{font:10px 'DM Sans';letter-spacing:.2em;color:var(--rust);direction:ltr}.hero h1{font-size:clamp(3.5rem,8vw,7.5rem);font-weight:300;letter-spacing:-.07em;line-height:1.2;margin:25px 0}.hero h1 em{font:italic 1.05em var(--serif);direction:ltr;display:block}.intro{font-size:14px;line-height:2.2;color:var(--muted);max-width:390px}.hero-actions{display:flex;align-items:center;gap:20px;margin-top:38px}.circle-link{width:58px;height:58px;border:1px solid;border-radius:50%;display:grid;place-items:center;font-size:24px;transition:.3s}.circle-link:hover{background:var(--ink);color:var(--paper);transform:rotate(-35deg)}.hero-actions small{color:var(--muted);line-height:2}.art{height:min(70vh,650px);min-height:400px;display:grid;place-items:center;perspective:900px}.cake-scene{width:min(48vw,550px);aspect-ratio:1;position:relative;animation:float 7s ease-in-out infinite;transform-style:preserve-3d}.cake-scene:before{content:"";position:absolute;inset:12%;border:1px solid #c9bdad;border-radius:50%;transform:rotateX(65deg)}.plate{position:absolute;left:12%;bottom:17%;width:76%;height:14%;border-radius:50%;background:linear-gradient(#faf6ed,#cbbba6);box-shadow:0 24px 28px #79644a2b;transform:rotate(-5deg)}.cake{position:absolute;left:27%;top:26%;width:46%;height:49%;transform:rotate(-7deg);filter:drop-shadow(0 20px 18px #59452b30)}.bodycake{position:absolute;inset:12% 4% 7%;background:linear-gradient(90deg,#c3a17f,#f2e2ca 35%,#d7bea0);border-radius:5% 5% 17% 17%;box-shadow:inset 12px 0 15px #fff7}.topcake{position:absolute;top:0;left:4%;width:92%;height:25%;border-radius:50%;background:linear-gradient(140deg,#fff9eb,#dfcdb4);border:1px solid #d3c0a8}.icing{position:absolute;top:9%;left:3%;width:94%;height:14%;border-radius:50%;background:#fff9ec;box-shadow:0 7px 0 #d9c7af}.berry{position:absolute;top:0;left:46%;width:23px;height:25px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#df947a,#963d36);z-index:2;box-shadow:18px 5px 0 -5px #b45b4c,-15px 8px 0 -5px #a94a40}.petal{position:absolute;top:-6%;right:20%;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#d49b55 0 12%,transparent 14%),radial-gradient(ellipse at 50% 0%,#fff0d8 0 25%,transparent 27%),radial-gradient(ellipse at 100% 50%,#fff0d8 0 25%,transparent 27%),radial-gradient(ellipse at 50% 100%,#fff0d8 0 25%,transparent 27%),radial-gradient(ellipse at 0 50%,#fff0d8 0 25%,transparent 27%);z-index:3}.art-note{position:absolute;bottom:4%;right:5%;font:italic 13px var(--serif);direction:ltr;color:var(--muted)}.index{position:absolute;bottom:22px;left:8vw;font:10px 'DM Sans';letter-spacing:.15em;color:#8d8579;direction:ltr}.marquee{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;background:#e8e1d5}.track{display:flex;gap:40px;width:max-content;animation:move 28s linear infinite;direction:ltr}.track span{font:italic 18px var(--serif);color:#82796d;white-space:nowrap}.track b{color:var(--rust);font-weight:400}@keyframes move{to{transform:translateX(-50%)}}@keyframes float{50%{transform:translateY(-13px) rotate(2deg)}}.section{padding:115px 8vw}.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}.section h2{font-size:clamp(2.5rem,5vw,5rem);font-weight:300;letter-spacing:-.06em;line-height:1.3;margin:12px 0}.section h2 em{font:italic 1em var(--serif)}.desc{max-width:300px;font-size:13px;line-height:2.2;color:var(--muted)}.dark{background:#292822;color:var(--paper)}.dark .desc{color:#bdb5a8}.dark .kicker{color:#c28a6c}.sphere-area{height:570px;position:relative;display:grid;place-items:center;perspective:1000px;touch-action:pan-y}.sphere{width:min(70vw,520px);aspect-ratio:1;position:relative;transform-style:preserve-3d;cursor:grab}.sphere:active{cursor:grabbing}.tile{position:absolute;left:50%;top:50%;width:clamp(85px,13vw,140px);height:clamp(105px,16vw,165px);overflow:hidden;border:1px solid #ffffff55;border-radius:4px;background:#665746;box-shadow:0 12px 24px #0005;backface-visibility:hidden}.tile img{width:100%;height:100%;object-fit:cover;display:block}.hint{position:absolute;bottom:20px;font:10px 'DM Sans';letter-spacing:.15em;color:#aaa293;direction:ltr}.gallery{background:#e7e0d4}.works{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work:nth-child(2){margin-top:65px}.work:nth-child(3){margin-top:120px}.photo{height:clamp(240px,34vw,430px);overflow:hidden;background:#d4c5b1}.photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s;filter:saturate(.8)}.work:hover img{transform:scale(1.05)}.work-caption{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:15px 2px;font-size:12px}.work-caption span:last-child{font:italic 12px var(--serif);direction:ltr;color:var(--muted)}.placeholder-note{font-size:10px;color:var(--muted);margin-top:25px}.story{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center}.story-photo{height:560px;background:#d2c2ae;overflow:hidden}.story-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.7)}.story-copy p{max-width:460px;font-size:14px;line-height:2.5;color:var(--muted)}.signature{font:italic 34px var(--serif);direction:ltr;text-align:left;color:var(--rust);margin-top:40px}.order{background:#dcd3c5}.order-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw}.order-copy p{font-size:13px;line-height:2.3;color:var(--muted)}.order-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 18px}.field{display:flex;flex-direction:column;gap:8px}.field.full,.submit{grid-column:1/-1}.field label{font-size:11px;color:#625c52}.field input,.field textarea,.field select{background:transparent;border:0;border-bottom:1px solid #a79c8d;border-radius:0;padding:11px 0;outline:none;color:var(--ink);font:16px 'B Nazanin'}.field textarea{min-height:75px;resize:vertical}.submit{display:flex;justify-content:space-between;padding:17px 20px;background:none;border:1px solid var(--ink);cursor:pointer;transition:.3s}.submit:hover{background:var(--ink);color:var(--paper)}footer{background:#292822;color:var(--paper);padding:60px 7vw 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:50px}.footer-logo{font:clamp(3rem,8vw,6rem) var(--serif);direction:ltr;letter-spacing:-.07em}.footer-info{font-size:12px;line-height:2.5;color:#c2baad}.footer-bottom{border-top:1px solid #514d43;padding-top:20px;display:flex;justify-content:space-between;font-size:10px;color:#a49c8f}.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.visible{opacity:1;transform:none}
-@media(max-width:760px){header{height:70px;padding:0 6vw}.menu{display:block}.nav{display:none;position:absolute;top:69px;right:0;left:0;background:var(--paper);padding:22px 7vw;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.hero{grid-template-columns:1fr;padding:60px 7vw 70px;gap:0}.hero h1{font-size:clamp(3.5rem,14vw,6rem);margin:18px 0}.art{height:360px;min-height:0}.cake-scene{width:min(85vw,420px)}.section{padding:80px 7vw}.head{display:block;margin-bottom:35px}.desc{margin-top:15px}.sphere-area{height:420px}.sphere{width:88vw}.tile{width:clamp(75px,19vw,112px);height:clamp(92px,23vw,138px)}.works{grid-template-columns:1fr 1fr;gap:12px}.work:nth-child(2),.work:nth-child(3){margin-top:0}.work:nth-child(3){grid-column:1/-1;width:78%;margin:12px auto 0}.photo{height:clamp(210px,55vw,320px)}.story{grid-template-columns:1fr;gap:35px}.story-photo{height:420px}.order-layout{grid-template-columns:1fr;gap:40px}.footer-top{display:block}.footer-info{margin-top:25px}.footer-bottom{gap:15px;flex-wrap:wrap}}
-@media(max-width:430px){.art{height:310px}.works{gap:9px}.photo{height:210px}.order-form{grid-template-columns:1fr}.field.full,.submit{grid-column:1}.sphere-area{height:360px}}
+@font-face{font-family:BNazanin;src:url('https://rtlfonts.com/fonts/b-nazanin/B-Nazanin_rtlfonts.com.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{--wine:#26151b;--wine2:#3a2029;--cream:#f4eee5;--paper:#e9dfd2;--ink:#281a1c;--muted:#85746d;--rose:#c87970;--gold:#c7a77b;--line:#d6c9bb;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:BNazanin,serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--rose);color:white}
+.topline{height:5px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--wine))}
+header{height:82px;padding:0 6.5vw;display:flex;align-items:center;justify-content:space-between;background:var(--cream);position:sticky;top:0;z-index:20;border-bottom:1px solid #d9cfc3}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-symbol{width:39px;height:39px;border:1px solid var(--wine);border-radius:50%;display:grid;place-items:center;color:var(--wine);font:italic 24px Georgia}
+.brand-name{font-size:20px;line-height:1.05}
+.brand-name small{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:.18em;color:var(--muted);direction:ltr;margin-top:5px}
+nav{display:flex;align-items:center;gap:34px;font-size:15px;color:#62514d}
+nav a{transition:color .25s}
+nav a:hover{color:var(--rose)}
+.nav-cta{padding:10px 21px;border:1px solid var(--wine);border-radius:40px;color:var(--wine)}
+.menu-btn{display:none;border:0;background:none;color:var(--wine);font-size:28px}
+.hero{background:var(--wine);color:var(--cream);min-height:690px;padding:64px 8vw 72px;display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;gap:5vw;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:570px;height:570px;border:1px solid #ffffff14;border-radius:50%;left:-190px;top:-230px}
+.hero:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #ffffff12;border-radius:50%;left:-100px;top:-140px}
+.hero-copy{position:relative;z-index:2;max-width:560px}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:14px;letter-spacing:.06em}
+.eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(54px,7vw,100px);font-weight:400;line-height:1.04;margin:28px 0 24px;letter-spacing:-.035em}
+.hero h1 span{display:block;color:#e4a69a}
+.hero-copy p{font-size:19px;line-height:2;color:#d9cbc3;max-width:440px;margin:0}
+.hero-actions{display:flex;align-items:center;gap:23px;margin-top:36px;flex-wrap:wrap}
+.primary-link{display:inline-flex;align-items:center;gap:22px;background:var(--rose);color:#25151a;padding:15px 24px;border-radius:2px;font-size:17px;transition:transform .25s,background .25s}
+.primary-link:hover{transform:translateY(-3px);background:#d78c81}
+.text-link{font-size:15px;color:#e4d7cf;border-bottom:1px solid #8e6d6c;padding-bottom:5px}
+.hero-meta{display:flex;gap:35px;margin-top:58px;color:#b9a7a0;font-size:13px}
+.hero-meta strong{display:block;color:var(--gold);font:24px Georgia;margin-bottom:5px;direction:ltr}
+.hero-art{position:relative;z-index:1;min-height:520px;display:flex;align-items:center;justify-content:center}
+.hero-photo{width:min(100%,520px);height:510px;overflow:hidden;border-radius:48% 48% 4px 4px;position:relative;background:#563b3b;box-shadow:0 30px 70px #10090c70}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-photo:after{content:"";position:absolute;inset:14px;border:1px solid #fff8;border-radius:48% 48% 2px 2px;pointer-events:none}
+.photo-stamp{position:absolute;bottom:22px;right:-20px;background:var(--cream);color:var(--wine);padding:17px 22px;box-shadow:0 12px 30px #0003;z-index:3;font-size:15px}
+.photo-stamp small{display:block;font:10px Georgia;direction:ltr;letter-spacing:.14em;color:var(--rose);margin-bottom:5px}
+.vertical-note{position:absolute;left:2px;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left center;color:#b99d91;font:10px Georgia;letter-spacing:.22em;direction:ltr}
+.ticker{background:var(--rose);color:var(--wine);overflow:hidden;padding:13px 0}
+.ticker-track{display:flex;align-items:center;gap:35px;width:max-content;white-space:nowrap;animation:marquee 35s linear infinite;font-size:18px}
+.ticker-track span{display:flex;align-items:center;gap:35px}
+.ticker-track b{font:17px Georgia;color:var(--cream)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.section{padding:112px 8vw}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:52px}
+.overline{font:11px Georgia;letter-spacing:.22em;color:var(--rose);direction:ltr}
+.section h2{font-size:clamp(40px,5.4vw,70px);font-weight:400;line-height:1.18;margin:12px 0 0;letter-spacing:-.025em}
+.section-head p{max-width:330px;font-size:17px;line-height:2;color:var(--muted);margin:0}
+.gallery-section{background:var(--cream)}
+.gallery-grid{display:grid;grid-template-columns:1.08fr .92fr 1fr;gap:18px;align-items:start}
+.gallery-card:nth-child(2){margin-top:76px}
+.gallery-card:nth-child(3){margin-top:32px}
+.gallery-image{height:clamp(260px,37vw,475px);overflow:hidden;background:#d7c6b8;position:relative}
+.gallery-image img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.91)}
+.gallery-card:hover img{transform:scale(1.055)}
+.gallery-caption{display:flex;align-items:center;justify-content:space-between;padding:15px 3px;border-bottom:1px solid var(--line);font-size:17px}
+.gallery-caption small{font:11px Georgia;color:var(--muted);direction:ltr;letter-spacing:.1em}
+.gallery-foot{display:flex;justify-content:space-between;align-items:center;margin-top:36px;color:var(--muted);font-size:14px}
+.gallery-foot a{color:var(--wine);border-bottom:1px solid var(--rose);padding-bottom:4px}
+.statement{background:var(--paper);display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:center}
+.statement-art{height:550px;position:relative}
+.statement-art img{width:82%;height:100%;object-fit:cover;position:relative;z-index:1}
+.statement-art:before{content:"";position:absolute;inset:30px 0 -25px 12%;border:1px solid var(--rose)}
+.statement-art:after{content:"A";position:absolute;bottom:-45px;right:4%;font:italic 180px Georgia;color:#c9b8a7;z-index:2}
+.statement-copy h2{font-size:clamp(42px,5vw,68px);line-height:1.35;font-weight:400;margin:15px 0 25px}
+.statement-copy h2 em{font-style:normal;color:#a95f5c}
+.statement-copy p{font-size:18px;line-height:2.35;color:#75645f;max-width:530px}
+.signature{font:italic 31px Georgia;color:#a95f5c;direction:ltr;margin-top:35px}
+.values{background:var(--wine);color:var(--cream);padding:82px 8vw}
+.values-head{text-align:center;margin-bottom:48px}
+.values-head .overline{color:var(--gold)}
+.values-head h2{font-size:clamp(35px,4.5vw,58px);font-weight:400;margin:12px 0}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #ffffff30;border-bottom:1px solid #ffffff30}
+.value{padding:32px 28px;text-align:center;border-left:1px solid #ffffff30}
+.value:last-child{border-left:0}
+.value b{font:italic 34px Georgia;color:var(--gold);display:block;margin-bottom:14px}
+.value h3{font-size:22px;font-weight:400;margin:0 0 9px}
+.value p{font-size:15px;color:#c8b7b0;line-height:1.9;margin:0}
+.contact{background:var(--cream);display:grid;grid-template-columns:1fr .8fr;gap:8vw;align-items:center}
+.contact h2{font-size:clamp(44px,6vw,78px);font-weight:400;line-height:1.25;margin:14px 0 22px}
+.contact p{font-size:18px;line-height:2.2;color:var(--muted);max-width:520px}
+.contact-panel{background:var(--paper);padding:38px;position:relative}
+.contact-panel:before{content:"";position:absolute;inset:12px;border:1px solid #c9b7a8;pointer-events:none}
+.contact-panel>*{position:relative}
+.contact-panel h3{font-size:26px;font-weight:400;margin:0 0 15px}
+.contact-panel p{font-size:16px;margin:0 0 22px}
+.contact-panel a{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #c8b8aa;padding:15px 0;font-size:17px}
+.contact-panel a:last-child{border-bottom:1px solid #c8b8aa}
+.contact-panel a span{color:#a65f5c;font:20px Georgia;direction:ltr}
+footer{background:#1b1015;color:var(--cream);padding:55px 8vw 24px}
+.footer-main{display:flex;justify-content:space-between;gap:30px;align-items:end;padding-bottom:45px}
+.footer-title{font-size:clamp(45px,7vw,86px);line-height:1}
+.footer-title span{color:var(--rose)}
+.footer-tag{color:#bdaaa1;font-size:15px;line-height:2;margin-top:15px}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;color:#d2c2b9;font-size:15px}
+.footer-bottom{border-top:1px solid #ffffff25;padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:#9e8a82;font-size:12px}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:900px){header{padding:0 5vw}nav{gap:18px}.hero{padding-inline:6vw;gap:3vw}.hero-art{min-height:440px}.hero-photo{height:430px}.section{padding:85px 6vw}.statement{gap:6vw}.statement-art{height:450px}}
+@media(max-width:700px){
+ header{height:72px}.menu-btn{display:block}nav{display:none;position:absolute;top:71px;right:0;left:0;background:var(--cream);padding:22px 7vw 26px;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #25151a12}nav.open{display:flex}.nav-cta{text-align:center}
+ .hero{grid-template-columns:1fr;padding:54px 7vw 56px;gap:20px;min-height:auto}.hero h1{font-size:clamp(56px,13vw,84px);margin:22px 0}.hero-copy p{font-size:17px}.hero-art{min-height:0;padding:15px 10px 30px}.hero-photo{width:88%;height:390px}.photo-stamp{right:-2px;bottom:4px}.vertical-note{left:-2px}.hero-meta{margin-top:37px;gap:24px}
+ .section{padding:76px 7vw}.section-head{display:block;margin-bottom:35px}.section-head p{margin-top:15px}.gallery-grid{grid-template-columns:1fr 1fr;gap:13px}.gallery-card:nth-child(2),.gallery-card:nth-child(3){margin-top:0}.gallery-card:nth-child(3){grid-column:1/-1;width:76%;margin:12px auto 0}.gallery-image{height:clamp(220px,58vw,340px)}.gallery-foot{align-items:flex-start;gap:15px;flex-direction:column}
+ .statement{grid-template-columns:1fr;gap:48px}.statement-art{height:390px;width:83%;margin:auto}.statement-art img{width:88%}.statement-art:after{font-size:130px;bottom:-40px}.statement-copy h2{font-size:48px}
+ .values{padding:65px 7vw}.value-grid{grid-template-columns:1fr}.value{border-left:0;border-bottom:1px solid #ffffff30;padding:27px 15px}.value:last-child{border-bottom:0}
+ .contact{grid-template-columns:1fr;gap:30px}.contact-panel{padding:30px}.footer-main{display:block}.footer-links{margin-top:28px}.footer-bottom{flex-direction:column;gap:8px}
+}
+@media(max-width:390px){.hero-photo{height:330px}.hero-meta{gap:15px}.hero-meta strong{font-size:21px}.gallery-grid{gap:9px}.gallery-image{height:205px}.contact-panel{padding:24px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-
-/* Lighter sphere: fewer, slightly larger tiles; keep the same rotation controls */
-.sphere-area{height:clamp(410px,64vw,620px);perspective:1200px;overflow:hidden}
-.sphere{width:min(86vw,440px);aspect-ratio:1;transform-style:preserve-3d;will-change:transform;touch-action:pan-y}
-.tile{width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:3px}
-@media(max-width:600px){.sphere{width:min(88vw,370px)}.tile{width:48px;height:48px;margin:-24px 0 0 -24px}.sphere-area{height:440px}}
-
-/* Full sphere with half the original tile count */
-.sphere-area{overflow:hidden}
-.tile{width:88px;height:58px;margin:-29px 0 0 -44px}
-@media(max-width:600px){.tile{width:72px;height:48px;margin:-24px 0 0 -36px}}
 </style>
 </head>
 <body>
-<div class="loader" id="loader"><div><strong>Afrooz.</strong><small>ARTISAN DECORATIVE CAKES · AHVAZ</small></div></div><div class="grain"></div>
-<header><a class="brand" href="#top"><span class="mark">A</span><span class="brandname">Afrooz Marashi</span></a><nav class="nav" id="nav"><a href="#works">آثار منتخب</a><a href="#story">داستان ما</a><a href="#order">سفارش کیک ↗</a></nav><button class="menu" id="menu" aria-label="منو">☰</button></header>
-<main id="top">
-<section class="hero"><div><div class="eyebrow">ARTISAN DECORATIVE CAKES · AHVAZ / IRAN</div><h1>هنرِ شیرینِ<em>لحظه‌ها</em></h1><p class="intro">کیک‌هایی فراتر از یک طعم؛ هر کدام یک اثر دست‌ساز، با الهام از زیبایی‌های کوچک و لحظه‌هایی که ارزش به‌خاطر سپردن دارند.</p><div class="hero-actions"><a class="circle-link" href="#works">↙</a><small>مجموعه‌ای از کیک‌های هنری و دکوراتیو<br>ساخته‌شده با ظرافت و خیال</small></div></div>
-<div class="art"><div class="cake-scene"><img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/907449065_18605119816067778_3008648877051199109_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FF61Mlyvc3YQ7kNvwHp85R0&_nc_oc=AdokY2pNqlSAiIXgY5TQnoW0hfDE5HwoBhLD3yVL4BrY_WblelWxdtdhb3-p2wSSwiM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXnkHYoUCXCXV22Lq_l6kv0_xQvfKlOdthEh7UkkxR29g&oe=6B221891" alt="کیک هنری از مجموعه کیک‌های افروز مرعشی" fetchpriority="high"></div></div><div class="index">01 — 04 / THE ART OF CAKE</div></section>
-<div class="marquee"><div class="track"><span>Made by hand</span><b>✳</b><span>Sweet little details</span><b>✳</b><span>Art you can taste</span><b>✳</b><span>Afrooz Marashi</span><b>✳</b><span>Made by hand</span><b>✳</b><span>Sweet little details</span><b>✳</b><span>Art you can taste</span><b>✳</b><span>Afrooz Marashi</span><b>✳</b></div></div>
-<section class="section dark" id="works"><div class="head reveal"><div><div class="kicker">A CURATED COLLECTION</div><h2>هر کیک، یک <em>داستان</em></h2></div><p class="desc">فرم، رنگ و جزئیات؛ مجموعه‌ای از تجربه‌های شیرین که با دست و خیال شکل گرفته‌اند.</p></div><div class="sphere-area"><div class="sphere" id="sphere"></div><div class="hint">DRAG TO EXPLORE · 360°</div></div></section>
-<section class="section gallery"><div class="head reveal"><div><div class="kicker">SELECTED WORKS · 2026</div><h2>قطعه‌هایی از <em>هنر</em></h2></div><p class="desc">چند قاب از دنیای افروز؛ هر تصویر جای خود را برای عکس واقعی نمونه‌کارها دارد.</p></div><div class="works">
-<article class="work reveal"><div class="photo"><img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/882518010_18602130748067778_2834934344026861011_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rQjuMIcBloAQ7kNvwG08uSV&_nc_oc=AdqZiNAVm1_OBLIxy9obUAUdNkJUeO2OSBx0SLtdFu4s8veOKeKJ9oq7gBIsWHc6eiU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXbBn1Y2j8PYG9FeuS88ftFrmRLiLzd7AMDbr57f42dFw&oe=6B221628" alt="کیک دکوراتیو با تزئینات خامه‌ای"></div><div class="work-caption"><strong>باغِ خامه‌ای</strong><span>01 / SIGNATURE</span></div></article>
-<article class="work reveal"><div class="photo"><img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/836570848_18593385487067778_3003510367312813230_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LfP75KM-kXUQ7kNvwFG-Zs-&_nc_oc=Adp20BkU7fqeae1doHsd97A6P_x7jp7ZCC5L9OJCygXeX4up56dvolCWqA0hCLfF8r4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUTzY8WkP3cecbCSD32VQD-yjFPp_Cyx3VTcczqTOnlvQ&oe=6B220A8B" alt="کیک هنری"></div><div class="work-caption"><strong>رؤیای لطیف</strong><span>02 / ART</span></div></article>
-<article class="work reveal"><div class="photo"><img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/823786874_18590396230067778_8094259300233429156_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4wikeRB3shsQ7kNvwG7Yl2H&_nc_oc=AdqIRjIWW3XiC-zcGeFLrUYHWjGSjAtJ7qQng8-3jO9bSWaFkcPW-vcf5i-Bysi0DHk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV0Ofmai7oJYjGTwbkERTXSaSAUhlPK6hURDnIB__Z4Hw&oe=6B222D69" alt="دسر و کیک تزئینی"></div><div class="work-caption"><strong>لحظه‌ی شیرین</strong><span>03 / MOMENTS</span></div></article></div><p class="placeholder-note">تصاویر این نسخه مستقیماً از پیج عمومی اینستاگرام گرفته شده‌اند و ممکن است با تغییر لینک‌های اینستاگرام نیاز به جایگزینی داشته باشند.</p></section>
-<section class="section story" id="story"><div class="story-photo reveal"><img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/801477121_18586116799067778_5224016904787783304_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fgfx24aFRXkQ7kNvwEJZB_J&_nc_oc=Adrtm-boScn5kf_HISX-7tB6y1ZndgQVYDh1RwnQPzAZ4FfpRRSEoWUZGAPEK8WZ9SY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWvCMS2HPZ5M12JPwzr2GXmflvlfS7m_A1yfdpR3TSeIg&oe=6B2210F5" alt="جزئیات هنری دسر"></div><div class="story-copy reveal"><div class="kicker">THE STORY BEHIND THE CRAFT</div><h2>زیبایی در جزئیات است؛ <em>شیرینی در خاطره.</em></h2><p>در دنیای افروز مرعشی، هر سفارش فرصتی‌ست برای ساختن چیزی منحصربه‌فرد. از انتخاب رنگ و فرم تا آخرین جزئیات تزئین، همه‌چیز با دقت و عشق شکل می‌گیرد تا کیک شما بخشی از خاطره‌ی یک روز خاص باشد.</p><div class="signature">Afrooz Marashi</div></div></section>
-<section class="section order" id="order"><div class="order-layout"><div class="order-copy reveal"><div class="kicker">LET'S MAKE IT SPECIAL</div><h2>داستان شیرینِ شما از اینجا شروع می‌شود.</h2><p>ایده‌تان را برای ما بنویسید. برای هماهنگی سفارش کیک دکوراتیو در اهواز، جزئیات اولیه را ثبت کنید.</p></div><form class="order-form reveal" id="orderForm"><div class="field"><label for="name">نام شما</label><input id="name" name="name" required placeholder="نام و نام خانوادگی"></div><div class="field"><label for="phone">شماره تماس</label><input id="phone" name="phone" inputmode="tel" required placeholder="شماره همراه"></div><div class="field"><label for="date">تاریخ موردنظر</label><input id="date" name="date" type="text" placeholder="مثلاً ۲۰ دی"></div><div class="field"><label for="kind">مناسبت</label><select id="kind" name="kind"><option>انتخاب مناسبت</option><option>تولد</option><option>سالگرد</option><option>جشن و مهمانی</option><option>سفارش خاص</option></select></div><div class="field full"><label for="details">توضیحات و ایده‌ی شما</label><textarea id="details" name="details" placeholder="رنگ، سبک، تعداد نفرات یا هر ایده‌ای که دارید..."></textarea></div><button class="submit" type="submit"><span>ثبت درخواست اولیه</span><span>↗</span></button><p class="field full" id="formMessage" aria-live="polite" style="font-size:11px;color:#7b5949;line-height:1.8">این فرم فعلاً نمایشی است و اطلاعات را به جایی ارسال نمی‌کند؛ برای فعال‌سازی ثبت سفارش باید راه ارتباطی تأییدشده اضافه شود.</p></form></div></section>
+<div class="topline"></div>
+<header>
+ <a class="brand" href="#home" aria-label="افروز مرعشی، صفحه اصلی"><span class="brand-symbol">A</span><span class="brand-name">افروز مرعشی<small>ARTISAN CAKE ATELIER</small></span></a>
+ <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+ <nav id="nav"><a href="#works">گالری آثار</a><a href="#about">درباره افروز</a><a href="#craft">نگاه ما</a><a class="nav-cta" href="#contact">سفارش اختصاصی ↗</a></nav>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow">آتلیه کیک‌های هنری · اهواز</div>
+  <h1>شیرینیِ یک لحظه،<span>زیباییِ یک اثر.</span></h1>
+  <p>کیک‌هایی که فقط برای چشیدن ساخته نمی‌شوند؛ برای ماندن در قاب خاطره‌ها طراحی می‌شوند. هر سفارش، داستانی‌ست با امضای دست‌های ما.</p>
+  <div class="hero-actions"><a class="primary-link" href="#works">دیدن مجموعه آثار <span>↙</span></a><a class="text-link" href="#contact">برای سفارش با ما آشنا شوید</a></div>
+  <div class="hero-meta"><div><strong>01</strong>طراحی با جزئیات</div><div><strong>100%</strong>ساخته‌شده با دست</div><div><strong>AHV</strong>اهواز، ایران</div></div>
+ </div>
+ <div class="hero-art">
+  <div class="hero-photo"><img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/907449065_18605119816067778_3008648877051199109_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=FF61Mlyvc3YQ7kNvwHp85R0&amp;_nc_oc=AdokY2pNqlSAiIXgY5TQnoW0hfDE5HwoBhLD3yVL4BrY_WblelWxdtdhb3-p2wSSwiM&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;_nc_gid=guUUr8vhJNCe7g9itAvwXA&amp;_nc_ss=7b789&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXnkHYoUCXCXV22Lq_l6kv0_xQvfKlOdthEh7UkkxR29g&amp;oe=6B221891" alt="کیک دکوراتیو هنری از مجموعه افروز مرعشی" fetchpriority="high"></div>
+  <div class="photo-stamp"><small>MADE WITH INTENTION</small>یک اثر، برای یک روز خاص</div><div class="vertical-note">AFROOZ MARASHI · CAKE ATELIER</div>
+ </div>
+</section>
+<div class="ticker"><div class="ticker-track"><span>هنر در جزئیات است <b>✳</b> لحظه‌ها را شیرین‌تر بسازیم <b>✳</b> طراحی اختصاصی کیک <b>✳</b> ساخته‌شده با عشق <b>✳</span><span>هنر در جزئیات است <b>✳</b> لحظه‌ها را شیرین‌تر بسازیم <b>✳</b> طراحی اختصاصی کیک <b>✳</b> ساخته‌شده با عشق <b>✳</b></span></div></div>
+<section class="section gallery-section" id="works">
+ <div class="section-head reveal"><div><div class="overline">SELECTED CREATIONS · 2026</div><h2>از خیال تا <span style="color:var(--rose)">قابِ واقعیت</span></h2></div><p>هر کیک، ترکیبی‌ست از سلیقه، رنگ و ظرافت. اینجا چند نمونه از دنیای دست‌ساز افروز را ببینید.</p></div>
+ <div class="gallery-grid">
+  <article class="gallery-card reveal"><div class="gallery-image"><img loading="lazy" src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/882518010_18602130748067778_2834934344026861011_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rQjuMIcBloAQ7kNvwG08uSV&amp;_nc_oc=AdqZiNAVm1_OBLIxy9obUAUdNkJUeO2OSBx0SLtdFu4s8veOKeKJ9oq7gBIsWHc6eiU&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;_nc_gid=guUUr8vhJNCe7g9itAvwXA&amp;_nc_ss=7b789&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXbBn1Y2j8PYG9FeuS88ftFrmRLiLzd7AMDbr57f42dFw&amp;oe=6B221628" alt="نمونه کیک دکوراتیو با طراحی اختصاصی"></div><div class="gallery-caption"><span>باغی از جزئیات</span><small>01 / SIGNATURE</small></div></article>
+  <article class="gallery-card reveal"><div class="gallery-image"><img loading="lazy" src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/836570848_18593385487067778_3003510367312813230_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=LfP75KM-kXUQ7kNvwFG-Zs-&amp;_nc_oc=Adp20BkU7fqeae1doHsd97A6P_x7jp7ZCC5L9OJCygXeX4up56dvolCWqA0hCLfF8r4&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;_nc_gid=guUUr8vhJNCe7g9itAvwXA&amp;_nc_ss=7b789&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUTzY8WkP3cecbCSD32VQD-yjFPp_Cyx3VTcczqTOnlvQ&amp;oe=6B220A8B" alt="کیک هنری دست‌ساز"></div><div class="gallery-caption"><span>رؤیای لطیف</span><small>02 / ART</small></div></article>
+  <article class="gallery-card reveal"><div class="gallery-image"><img loading="lazy" src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/823786874_18590396230067778_8094259300233429156_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=4wikeRB3shsQ7kNvwG7Yl2H&amp;_nc_oc=AdqIRjIWW3XiC-zcGeFLrUYHWjGSjAtJ7qQng8-3jO9bSWaFkcPW-vcf5i-Bysi0DHk&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;_nc_gid=guUUr8vhJNCe7g9itAvwXA&amp;_nc_ss=7b789&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQV0Ofmai7oJYjGTwbkERTXSaSAUhlPK6hURDnIB__Z4Hw&amp;oe=6B222D69" alt="کیک دکوراتیو با تزئین هنری"></div><div class="gallery-caption"><span>لحظه‌ی شیرین</span><small>03 / MOMENTS</small></div></article>
+ </div>
+ <div class="gallery-foot"><span>برای دیدن نمونه‌های بیشتر، به صفحه اینستاگرام سر بزنید.</span><a href="https://www.instagram.com/karen.cakes.ahvaz/" target="_blank" rel="noopener">مشاهده آثار بیشتر در اینستاگرام ↗</a></div>
+</section>
+<section class="section statement" id="about">
+ <div class="statement-art reveal"><img loading="lazy" src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/801477121_18586116799067778_5224016904787783304_n.jpg?stp=dst-jpg_e35_s640x640_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=fgfx24aFRXkQ7kNvwEJZB_J&amp;_nc_oc=Adrtm-boScn5kf_HISX-7tB6y1ZndgQVYDh1RwnQPzAZ4FfpRRSEoWUZGAPEK8WZ9SY&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;_nc_gid=guUUr8vhJNCe7g9itAvwXA&amp;_nc_ss=7b789&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQWvCMS2HPZ5M12JPwzr2GXmflvlfS7m_A1yfdpR3TSeIg&amp;oe=6B2210F5" alt="جزئیات یک کیک هنری از آتلیه افروز"></div>
+ <div class="statement-copy reveal"><div class="overline">A LITTLE ABOUT THE ATELIER</div><h2>ما فقط کیک نمی‌سازیم؛<br><em>خاطره طراحی می‌کنیم.</em></h2><p>در آتلیه افروز مرعشی، هر سفارش از یک ایده شروع می‌شود؛ از رنگی که دوست دارید، از حال‌وهوای جشن‌تان، از جزئیاتی که برای شما معنا دارند. بعد، با حوصله و دقت، آن ایده به کیکی تبدیل می‌شود که شبیه هیچ‌کدام دیگر نیست.</p><div class="signature">Afrooz Marashi</div></div>
+</section>
+<section class="values" id="craft">
+ <div class="values-head reveal"><div class="overline">THE WAY WE CREATE</div><h2>سه اصل در هر سفارش</h2></div>
+ <div class="value-grid">
+  <div class="value reveal"><b>01</b><h3>طراحی با فکر</h3><p>هر طرح با توجه به سلیقه و حال‌وهوای مناسبت شما شکل می‌گیرد.</p></div>
+  <div class="value reveal"><b>02</b><h3>توجه به جزئیات</h3><p>از ترکیب رنگ تا ظریف‌ترین تزئین، هیچ جزئیاتی اتفاقی نیست.</p></div>
+  <div class="value reveal"><b>03</b><h3>ساخت دست‌ساز</h3><p>هر سفارش با دقت و زمان کافی آماده می‌شود تا نتیجه، خاص و ماندگار باشد.</p></div>
+ </div>
+</section>
+<section class="section contact" id="contact">
+ <div class="reveal"><div class="overline">LET'S CREATE SOMETHING SWEET</div><h2>برای لحظه‌ی خاص شما،<br>یک اثر خاص می‌سازیم.</h2><p>ایده یا تاریخ جشن‌تان را در دایرکت با ما در میان بگذارید. برای بررسی زمان و جزئیات سفارش، مستقیم با آتلیه در ارتباط باشید.</p><a class="primary-link" href="https://www.instagram.com/karen.cakes.ahvaz/" target="_blank" rel="noopener">شروع گفت‌وگو در اینستاگرام <span>↗</span></a></div>
+ <div class="contact-panel reveal"><h3>راه ارتباط با آتلیه</h3><p>برای مشاهده تازه‌ترین کارها و ثبت درخواست سفارش، از راه‌های زیر استفاده کنید.</p><a href="https://www.instagram.com/karen.cakes.ahvaz/" target="_blank" rel="noopener">اینستاگرام افروز مرعشی <span>↗</span></a><a href="#works">دیدن نمونه‌کارها <span>↗</span></a><a href="#home">بازگشت به ابتدای صفحه <span>↑</span></a></div>
+</section>
 </main>
-<footer><div class="footer-top"><div><div class="footer-logo">Afrooz.</div><div class="footer-info">کیک‌های دکوراتیو هنری<br>ساخته‌شده با عشق در اهواز، ایران</div></div><div class="footer-info">AFROOZ MARASHI<br>AHVAZ · IRAN<br><a href="#top">بازگشت به بالا ↑</a></div></div><div class="footer-bottom"><span>© 2026 AFROOZ MARASHI</span><span>MADE WITH CARE · AHVAZ</span></div></footer>
+<footer><div class="footer-main"><div><div class="footer-title">Afrooz<span>.</span></div><div class="footer-tag">کیک‌های دکوراتیو هنری · اهواز، ایران<br>ساخته‌شده برای لحظه‌هایی که فراموش نمی‌شوند.</div></div><div class="footer-links"><a href="#works">گالری آثار</a><a href="#about">درباره آتلیه</a><a href="#contact">ارتباط و سفارش</a><a href="https://www.instagram.com/karen.cakes.ahvaz/" target="_blank" rel="noopener">اینستاگرام ↗</a></div></div><div class="footer-bottom"><span>© ۲۰۲۶ افروز مرعشی · تمامی حقوق محفوظ است.</span><span>DESIGNED WITH CARE</span></div></footer>
 <script>
-const loader=document.getElementById('loader');window.addEventListener('load',()=>setTimeout(()=>loader.classList.add('hide'),650));setTimeout(()=>loader.classList.add('hide'),2500);
-const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const validPics=["https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/946642691_18610762876067778_7371127099970099991_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RgIoEb8Pjz4Q7kNvwEWsSEA&_nc_oc=AdqXskpLvTgRhtaw3OIcWv6EHIABjRsrt2fENb3hqmq2I6jQkcqBqXdpcjQ4HvS7mUE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUjBq0ayxdXT54Hvlyn99-nJRcmqIGuwdMqbtPcx2Qnuw&oe=6B222314","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/935864386_18609564019067778_4589583999156752097_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HljwncJX1BwQ7kNvwFV_Aoh&_nc_oc=AdqPGtldG9NRcy68SM1XcD6gSrTDzYOibiTfCybnYHeHwMWveHeT9fdoNfh2Lw_Q4q4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUESNAaaT1ZNVbtrTfWF0UBc04N81f6_w6eFtLen20QRw&oe=6B2230C1","https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/936503598_18608866048067778_2852652332315550220_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m84BMUEWHr0Q7kNvwHIGBNF&_nc_oc=Adr1uauBHaZupDgCoRWMLgyqVS55m0NubqV9m-o_SfeSJ2J4nBYF_Iht1sNBpc9V69o&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVcrE0P2RDcu3mo0K0y61PUIfUjepp5iOws13LYTANF-g&oe=6B2229D6","https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/927986620_18607564690067778_2281757310269336634_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RaS0I8Jfw_YQ7kNvwFEt_WW&_nc_oc=Adov-P_LK9Yt83wreDkExfWe3zWlnWJhAiJbQ4zuuvTYjsLm_w4We9AlfXO29liFGQ4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXzo0AMxbwBF_3NH8cLby28B1lWys8oV8lcFG2v5k7LDA&oe=6B223246","https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/904368214_18606368572067778_5176991862046192503_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qrIDruI7SocQ7kNvwFpypFZ&_nc_oc=AdpbuIeyRYJiZOpE_QOprC_MIg5hDDjzV_PT0j1gXgeQrJI1Mc2EMW4pNMm-7kpqKSo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXtr5Bw_kFFjPl15g7A6DrFssZa4aNOjPuvjZbYc11ovg&oe=6B222C69","https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/907449065_18605119816067778_3008648877051199109_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FF61Mlyvc3YQ7kNvwHp85R0&_nc_oc=AdokY2pNqlSAiIXgY5TQnoW0hfDE5HwoBhLD3yVL4BrY_WblelWxdtdhb3-p2wSSwiM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXnkHYoUCXCXV22Lq_l6kv0_xQvfKlOdthEh7UkkxR29g&oe=6B221891","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/882518010_18602130748067778_2834934344026861011_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rQjuMIcBloAQ7kNvwG08uSV&_nc_oc=AdqZiNAVm1_OBLIxy9obUAUdNkJUeO2OSBx0SLtdFu4s8veOKeKJ9oq7gBIsWHc6eiU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXbBn1Y2j8PYG9FeuS88ftFrmRLiLzd7AMDbr57f42dFw&oe=6B221628","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/836570848_18593385487067778_3003510367312813230_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LfP75KM-kXUQ7kNvwFG-Zs-&_nc_oc=Adp20BkU7fqeae1doHsd97A6P_x7jp7ZCC5L9OJCygXeX4up56dvolCWqA0hCLfF8r4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUTzY8WkP3cecbCSD32VQD-yjFPp_Cyx3VTcczqTOnlvQ&oe=6B220A8B","https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/823786874_18590396230067778_8094259300233429156_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4wikeRB3shsQ7kNvwG7Yl2H&_nc_oc=AdqIRjIWW3XiC-zcGeFLrUYHWjGSjAtJ7qQng8-3jO9bSWaFkcPW-vcf5i-Bysi0DHk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV0Ofmai7oJYjGTwbkERTXSaSAUhlPK6hURDnIB__Z4Hw&oe=6B222D69","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/801477121_18586116799067778_5224016904787783304_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fgfx24aFRXkQ7kNvwEJZB_J&_nc_oc=Adrtm-boScn5kf_HISX-7tB6y1ZndgQVYDh1RwnQPzAZ4FfpRRSEoWUZGAPEK8WZ9SY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWvCMS2HPZ5M12JPwzr2GXmflvlfS7m_A1yfdpR3TSeIg&oe=6B2210F5","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/770719777_18621763285045050_2352351567338687028_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=v9VXU4j02wIQ7kNvwHUkZE4&_nc_oc=AdpNI0ZLRBGyYSx14VvFAm0J0rVLI2UNyud14SNvdtZljt7Jv69ISxYYvudNmoRvP3U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVyUq1It1X3T_9E284vIX8orWbk2SMymGoW9cyX6LXJxw&oe=6B22215B","https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/771808414_18577739128067778_5267917828239307452_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GWyh3u5ReLUQ7kNvwEWNmp2&_nc_oc=AdoxdVQp_Ab3z066z0ER-zIfZC6A1tkJ61k5xRAW6ZqgX17wYvQCpyVI4h7XT3G1tmU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXTkrDosKDOMFMlGsBn66DjLhpRUP4Ll_aUAL1WuA0R4A&oe=6B2210B8"];
-const sphere=document.getElementById('sphere');
-const tiles=[];
-let rotY=0,rotX=-10,drag=false,lastX=0,lastY=0;
-function buildSphere(){
-  const columns=12,rows=12;
-  const radius=Math.min(190,Math.max(145,sphere.clientWidth*.43));
-  const longitudeStep=360/columns;
-  const latitudeStep=180/rows;
-  const tileWidth=2*radius*Math.sin((longitudeStep*Math.PI/180)/2)*.98;
-  const tileHeight=2*radius*Math.sin((latitudeStep*Math.PI/180)/2)*1.08;
-  sphere.innerHTML='';tiles.length=0;
-  for(let row=0;row<rows;row++){
-    const lat=-90+(row+.5)*latitudeStep;
-    for(let col=0;col<columns;col++){
-      const lon=col*longitudeStep;
-      const el=document.createElement('div');
-      el.className='tile';
-      el.style.width=tileWidth+'px';
-      el.style.height=tileHeight+'px';
-      el.style.margin=(-tileHeight/2)+'px 0 0 '+(-tileWidth/2)+'px';
-      const img=document.createElement('img');
-      img.loading='lazy';img.decoding='async';img.alt='کیک دکوراتیو افروز مرعشی';
-      img.src=validPics[(row*columns+col)%validPics.length];
-      img.referrerPolicy='no-referrer';
-      el.appendChild(img);
-      el.style.transform='rotateY('+lon+'deg) rotateX('+(-lat)+'deg) translateZ('+radius+'px)';
-      const crop=(row*7+col*13)%5;
-      img.style.objectPosition=['center','top','bottom','left','right'][crop];
-      sphere.appendChild(el);tiles.push(el);
-    }
-  }
-  renderSphere();
-}
-function renderSphere(){sphere.style.transform='rotateX('+rotX+'deg) rotateY('+rotY+'deg)'}
-buildSphere();
-let previous=performance.now();
-function animate(now){if(!drag){rotY+=(now-previous)*.0032;renderSphere()}previous=now;requestAnimationFrame(animate)}
-requestAnimationFrame(animate);
-sphere.addEventListener('pointerdown',e=>{drag=true;lastX=e.clientX;lastY=e.clientY;sphere.setPointerCapture(e.pointerId)});
-sphere.addEventListener('pointermove',e=>{if(!drag)return;rotY+=(e.clientX-lastX)*.45;rotX-=(e.clientY-lastY)*.4;rotX=Math.max(-65,Math.min(65,rotX));lastX=e.clientX;lastY=e.clientY;renderSphere()});
-function endDrag(){drag=false}
-sphere.addEventListener('pointerup',endDrag);sphere.addEventListener('pointercancel',endDrag);
-let sphereResizeTimer;window.addEventListener('resize',()=>{clearTimeout(sphereResizeTimer);sphereResizeTimer=setTimeout(buildSphere,140)});
-document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMessage').textContent='درخواست شما در این نسخه آزمایشی ارسال نشد. پس از افزودن شماره یا سرویس سفارش‌گیری، این بخش فعال می‌شود.';});
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('show'))}
 </script>
-</body></html>
+</body>
+</html>
