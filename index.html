@@ -8,6 +8,13 @@
 <title>افروز مرعشی | کیک‌های دکوراتیو هنری</title>
 <link rel="preconnect" href="https://rtlfonts.com" crossorigin>
 <style>@font-face{font-family:'B Nazanin';src:url('https://rtlfonts.com/fonts/b-nazanin/B-Nazanin_rtlfonts.com.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}button,input,textarea,select{font-family:'B Nazanin',serif!important} .cake-scene{width:min(48vw,550px);aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;box-shadow:0 24px 60px #59452b35;animation:float 7s ease-in-out infinite}.cake-scene:before,.cake-scene .plate,.cake-scene .cake,.cake-scene .art-note{display:none}.cake-scene>img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}@media(max-width:760px){.cake-scene{width:min(85vw,420px)}}
+
+/* Dense spherical photo mosaic */
+.sphere-area{height:clamp(410px,64vw,620px);perspective:1200px;overflow:visible}
+.sphere{width:min(86vw,440px);aspect-ratio:1;transform-style:preserve-3d;will-change:transform;touch-action:pan-y}
+.tile{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;overflow:hidden;border:1px solid rgba(238,233,223,.52);border-radius:2px;background:#51463b;box-shadow:0 1px 5px #0005;backface-visibility:hidden;transform-style:preserve-3d}
+.tile img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.03)}
+@media(max-width:600px){.sphere{width:min(88vw,370px)}.tile{width:38px;height:38px;margin:-19px 0 0 -19px}.sphere-area{height:440px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -40,54 +47,40 @@ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecti
 const validPics=["https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/946642691_18610762876067778_7371127099970099991_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RgIoEb8Pjz4Q7kNvwEWsSEA&_nc_oc=AdqXskpLvTgRhtaw3OIcWv6EHIABjRsrt2fENb3hqmq2I6jQkcqBqXdpcjQ4HvS7mUE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUjBq0ayxdXT54Hvlyn99-nJRcmqIGuwdMqbtPcx2Qnuw&oe=6B222314","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/935864386_18609564019067778_4589583999156752097_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HljwncJX1BwQ7kNvwFV_Aoh&_nc_oc=AdqPGtldG9NRcy68SM1XcD6gSrTDzYOibiTfCybnYHeHwMWveHeT9fdoNfh2Lw_Q4q4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUESNAaaT1ZNVbtrTfWF0UBc04N81f6_w6eFtLen20QRw&oe=6B2230C1","https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/936503598_18608866048067778_2852652332315550220_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m84BMUEWHr0Q7kNvwHIGBNF&_nc_oc=Adr1uauBHaZupDgCoRWMLgyqVS55m0NubqV9m-o_SfeSJ2J4nBYF_Iht1sNBpc9V69o&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVcrE0P2RDcu3mo0K0y61PUIfUjepp5iOws13LYTANF-g&oe=6B2229D6","https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/927986620_18607564690067778_2281757310269336634_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RaS0I8Jfw_YQ7kNvwFEt_WW&_nc_oc=Adov-P_LK9Yt83wreDkExfWe3zWlnWJhAiJbQ4zuuvTYjsLm_w4We9AlfXO29liFGQ4&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXzo0AMxbwBF_3NH8cLby28B1lWys8oV8lcFG2v5k7LDA&oe=6B223246","https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/904368214_18606368572067778_5176991862046192503_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qrIDruI7SocQ7kNvwFpypFZ&_nc_oc=AdpbuIeyRYJiZOpE_QOprC_MIg5hDDjzV_PT0j1gXgeQrJI1Mc2EMW4pNMm-7kpqKSo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXtr5Bw_kFFjPl15g7A6DrFssZa4aNOjPuvjZbYc11ovg&oe=6B222C69","https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/907449065_18605119816067778_3008648877051199109_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FF61Mlyvc3YQ7kNvwHp85R0&_nc_oc=AdokY2pNqlSAiIXgY5TQnoW0hfDE5HwoBhLD3yVL4BrY_WblelWxdtdhb3-p2wSSwiM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXnkHYoUCXCXV22Lq_l6kv0_xQvfKlOdthEh7UkkxR29g&oe=6B221891","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/882518010_18602130748067778_2834934344026861011_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rQjuMIcBloAQ7kNvwG08uSV&_nc_oc=AdqZiNAVm1_OBLIxy9obUAUdNkJUeO2OSBx0SLtdFu4s8veOKeKJ9oq7gBIsWHc6eiU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXbBn1Y2j8PYG9FeuS88ftFrmRLiLzd7AMDbr57f42dFw&oe=6B221628","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/836570848_18593385487067778_3003510367312813230_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LfP75KM-kXUQ7kNvwFG-Zs-&_nc_oc=Adp20BkU7fqeae1doHsd97A6P_x7jp7ZCC5L9OJCygXeX4up56dvolCWqA0hCLfF8r4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUTzY8WkP3cecbCSD32VQD-yjFPp_Cyx3VTcczqTOnlvQ&oe=6B220A8B","https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/823786874_18590396230067778_8094259300233429156_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4wikeRB3shsQ7kNvwG7Yl2H&_nc_oc=AdqIRjIWW3XiC-zcGeFLrUYHWjGSjAtJ7qQng8-3jO9bSWaFkcPW-vcf5i-Bysi0DHk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV0Ofmai7oJYjGTwbkERTXSaSAUhlPK6hURDnIB__Z4Hw&oe=6B222D69","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/801477121_18586116799067778_5224016904787783304_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fgfx24aFRXkQ7kNvwEJZB_J&_nc_oc=Adrtm-boScn5kf_HISX-7tB6y1ZndgQVYDh1RwnQPzAZ4FfpRRSEoWUZGAPEK8WZ9SY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWvCMS2HPZ5M12JPwzr2GXmflvlfS7m_A1yfdpR3TSeIg&oe=6B2210F5","https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/770719777_18621763285045050_2352351567338687028_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=v9VXU4j02wIQ7kNvwHUkZE4&_nc_oc=AdpNI0ZLRBGyYSx14VvFAm0J0rVLI2UNyud14SNvdtZljt7Jv69ISxYYvudNmoRvP3U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVyUq1It1X3T_9E284vIX8orWbk2SMymGoW9cyX6LXJxw&oe=6B22215B","https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/771808414_18577739128067778_5267917828239307452_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GWyh3u5ReLUQ7kNvwEWNmp2&_nc_oc=AdoxdVQp_Ab3z066z0ER-zIfZC6A1tkJ61k5xRAW6ZqgX17wYvQCpyVI4h7XT3G1tmU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=guUUr8vhJNCe7g9itAvwXA&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXTkrDosKDOMFMlGsBn66DjLhpRUP4Ll_aUAL1WuA0R4A&oe=6B2210B8"];
 const sphere=document.getElementById('sphere');
 const tiles=[];
-let rotY=0,rotX=-8,drag=false,lastX=0,lastY=0;
+let rotY=0,rotX=-10,drag=false,lastX=0,lastY=0;
 function buildSphere(){
-  const count=validPics.length;
-  const radius=Math.min(190,Math.max(112,sphere.clientWidth*.38));
-  sphere.innerHTML='';
-  tiles.length=0;
-  validPics.forEach((url,i)=>{
-    const phi=Math.acos(-1+2*(i+.5)/count);
-    const theta=Math.PI*(1+Math.sqrt(5))*i;
-    const el=document.createElement('div');
-    el.className='tile';
-    const img=document.createElement('img');
-    img.loading='lazy';img.alt='نمونه کیک دکوراتیو';img.src=url;img.referrerPolicy='no-referrer';
-    el.appendChild(img);
-    const x=radius*Math.sin(phi)*Math.cos(theta);
-    const y=radius*Math.cos(phi);
-    const z=radius*Math.sin(phi)*Math.sin(theta);
-    el.dataset.x=x;el.dataset.y=y;el.dataset.z=z;
-    el.dataset.phi=phi*180/Math.PI;
-    el.dataset.theta=theta*180/Math.PI;
-    sphere.appendChild(el);tiles.push(el);
-  });
+  const columns=24,rows=12;
+  const radius=Math.min(190,Math.max(145,sphere.clientWidth*.43));
+  sphere.innerHTML='';tiles.length=0;
+  for(let row=0;row<rows;row++){
+    const lat= -82.5 + row*15;
+    for(let col=0;col<columns;col++){
+      const lon=col*15;
+      const el=document.createElement('div');
+      el.className='tile';
+      const img=document.createElement('img');
+      img.loading='lazy';img.decoding='async';img.alt='کیک دکوراتیو افروز مرعشی';
+      img.src=validPics[(row*columns+col)%validPics.length];
+      img.referrerPolicy='no-referrer';
+      el.appendChild(img);
+      el.style.transform='rotateY('+lon+'deg) rotateX('+(-lat)+'deg) translateZ('+radius+'px)';
+      const crop=(row*7+col*13)%5;
+      img.style.objectPosition=['center','top','bottom','left','right'][crop];
+      sphere.appendChild(el);tiles.push(el);
+    }
+  }
   renderSphere();
 }
-function renderSphere(){
-  sphere.style.transform='rotateX('+rotX+'deg) rotateY('+rotY+'deg)';
-  const ry=rotY*Math.PI/180,rx=rotX*Math.PI/180;
-  tiles.forEach(el=>{
-    const x=+el.dataset.x,y=+el.dataset.y,z=+el.dataset.z;
-    const theta=+el.dataset.theta,phi=+el.dataset.phi;
-    const xr=x*Math.cos(ry)+z*Math.sin(ry);
-    const zr=-x*Math.sin(ry)+z*Math.cos(ry);
-    const depth=y*Math.sin(rx)+zr*Math.cos(rx);
-    el.style.transform='translate(-50%,-50%) translate3d('+x+'px,'+y+'px,'+z+'px) rotateY('+(90-theta)+'deg) rotateX('+(phi-90)+'deg)';
-    el.style.zIndex=String(Math.round(depth+500));
-    el.style.opacity='1';
-  });
-}
+function renderSphere(){sphere.style.transform='rotateX('+rotX+'deg) rotateY('+rotY+'deg)'}
 buildSphere();
-let prev=performance.now();
-function animate(t){if(!drag){rotY+=(t-prev)*.004;renderSphere()}prev=t;requestAnimationFrame(animate)}
+let previous=performance.now();
+function animate(now){if(!drag){rotY+=(now-previous)*.0032;renderSphere()}previous=now;requestAnimationFrame(animate)}
 requestAnimationFrame(animate);
 sphere.addEventListener('pointerdown',e=>{drag=true;lastX=e.clientX;lastY=e.clientY;sphere.setPointerCapture(e.pointerId)});
-sphere.addEventListener('pointermove',e=>{if(!drag)return;rotY+=(e.clientX-lastX)*.55;rotX-=(e.clientY-lastY)*.4;rotX=Math.max(-65,Math.min(65,rotX));lastX=e.clientX;lastY=e.clientY;renderSphere()});
-function stopDrag(){drag=false}
-sphere.addEventListener('pointerup',stopDrag);
-sphere.addEventListener('pointercancel',stopDrag);
-window.addEventListener('resize',()=>{buildSphere()});
+sphere.addEventListener('pointermove',e=>{if(!drag)return;rotY+=(e.clientX-lastX)*.45;rotX-=(e.clientY-lastY)*.4;rotX=Math.max(-65,Math.min(65,rotX));lastX=e.clientX;lastY=e.clientY;renderSphere()});
+function endDrag(){drag=false}
+sphere.addEventListener('pointerup',endDrag);sphere.addEventListener('pointercancel',endDrag);
+window.addEventListener('resize',()=>buildSphere());
 document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMessage').textContent='درخواست شما در این نسخه آزمایشی ارسال نشد. پس از افزودن شماره یا سرویس سفارش‌گیری، این بخش فعال می‌شود.';});
 </script>
 </body></html>
