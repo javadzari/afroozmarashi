@@ -62,13 +62,20 @@ let rotY=0,rotX=-10,drag=false,lastX=0,lastY=0;
 function buildSphere(){
   const columns=12,rows=12;
   const radius=Math.min(190,Math.max(145,sphere.clientWidth*.43));
+  const longitudeStep=360/columns;
+  const latitudeStep=180/rows;
+  const tileWidth=2*radius*Math.sin((longitudeStep*Math.PI/180)/2)*.98;
+  const tileHeight=2*radius*Math.sin((latitudeStep*Math.PI/180)/2)*1.08;
   sphere.innerHTML='';tiles.length=0;
   for(let row=0;row<rows;row++){
-    const lat= -82.5 + row*15;
+    const lat=-90+(row+.5)*latitudeStep;
     for(let col=0;col<columns;col++){
-      const lon=col*15;
+      const lon=col*longitudeStep;
       const el=document.createElement('div');
       el.className='tile';
+      el.style.width=tileWidth+'px';
+      el.style.height=tileHeight+'px';
+      el.style.margin=(-tileHeight/2)+'px 0 0 '+(-tileWidth/2)+'px';
       const img=document.createElement('img');
       img.loading='lazy';img.decoding='async';img.alt='کیک دکوراتیو افروز مرعشی';
       img.src=validPics[(row*columns+col)%validPics.length];
@@ -91,7 +98,7 @@ sphere.addEventListener('pointerdown',e=>{drag=true;lastX=e.clientX;lastY=e.clie
 sphere.addEventListener('pointermove',e=>{if(!drag)return;rotY+=(e.clientX-lastX)*.45;rotX-=(e.clientY-lastY)*.4;rotX=Math.max(-65,Math.min(65,rotX));lastX=e.clientX;lastY=e.clientY;renderSphere()});
 function endDrag(){drag=false}
 sphere.addEventListener('pointerup',endDrag);sphere.addEventListener('pointercancel',endDrag);
-window.addEventListener('resize',()=>buildSphere());
+let sphereResizeTimer;window.addEventListener('resize',()=>{clearTimeout(sphereResizeTimer);sphereResizeTimer=setTimeout(buildSphere,140)});
 document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMessage').textContent='درخواست شما در این نسخه آزمایشی ارسال نشد. پس از افزودن شماره یا سرویس سفارش‌گیری، این بخش فعال می‌شود.';});
 </script>
 </body></html>
