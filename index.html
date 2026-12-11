@@ -28,6 +28,11 @@ h1,h2{font-family:'B Nazanin',serif!important;font-weight:400!important;letter-s
 .sphere{width:min(86vw,440px);aspect-ratio:1;transform-style:preserve-3d;will-change:transform;touch-action:pan-y}
 .tile{width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:3px}
 @media(max-width:600px){.sphere{width:min(88vw,370px)}.tile{width:48px;height:48px;margin:-24px 0 0 -24px}.sphere-area{height:440px}}
+
+/* Full sphere with half the original tile count */
+.sphere-area{overflow:hidden}
+.tile{width:88px;height:58px;margin:-29px 0 0 -44px}
+@media(max-width:600px){.tile{width:72px;height:48px;margin:-24px 0 0 -36px}}
 </style>
 </head>
 <body>
@@ -55,7 +60,7 @@ const sphere=document.getElementById('sphere');
 const tiles=[];
 let rotY=0,rotX=-10,drag=false,lastX=0,lastY=0;
 function buildSphere(){
-  const columns=16,rows=8;
+  const columns=12,rows=12;
   const radius=Math.min(190,Math.max(145,sphere.clientWidth*.43));
   sphere.innerHTML='';tiles.length=0;
   for(let row=0;row<rows;row++){
