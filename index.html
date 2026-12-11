@@ -13,10 +13,10 @@
 <link rel="preconnect" href="https://scontent-iad3-1.cdninstagram.com" crossorigin>
 <style>
 @font-face{font-family:BNazanin;src:url('https://rtlfonts.com/fonts/b-nazanin/B-Nazanin_rtlfonts.com.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
-:root{--brown:#4b352a;--brown2:#654b3b;--cream:#f5eee4;--paper:#e9ddcf;--ink:#382b24;--muted:#857568;--latte:#a9876a;--gold:#c7a77b;--line:#d9cbbb}
+:root{--brown:#4b352a;--brown2:#654b3b;--cream:#f1e6d8;--paper:#e5d5c3;--ink:#382b24;--muted:#857568;--latte:#a9876a;--gold:#c7a77b;--line:#d9cbbb}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:82px}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:BNazanin,serif;overflow-x:hidden}
+html{background:#f1e6d8}body{margin:0;background:#f1e6d8;color:var(--ink);font-family:BNazanin,serif;overflow-x:hidden}
 h1,h2,h3{font-family:Estedad,BNazanin,serif}
 .hero h1{font-family:Estedad,BNazanin,serif;font-weight:600;letter-spacing:-.045em;line-height:1.45}
 .hero h1 span{font-family:Estedad,BNazanin,serif}
@@ -27,7 +27,7 @@ button{font:inherit}
 img{display:block;max-width:100%}
 ::selection{background:var(--latte);color:white}
 .topline{height:5px;background:linear-gradient(90deg,var(--brown),var(--latte),var(--cream))}
-header{height:82px;padding:0 6.5vw;display:flex;align-items:center;justify-content:space-between;background:var(--cream);position:sticky;top:0;z-index:20;border-bottom:1px solid #d9cfc3}
+header{background-color:#f1e6d8;height:82px;padding:0 6.5vw;display:flex;align-items:center;justify-content:space-between;background:var(--cream);position:sticky;top:0;z-index:20;border-bottom:1px solid #d9cfc3}
 .brand{display:flex;align-items:center;gap:12px}
 .brand-symbol{width:39px;height:39px;border:1px solid var(--brown);border-radius:50%;display:grid;place-items:center;color:var(--brown);font:italic 24px Estedad}
 .brand-name{font-size:20px;line-height:1.05}
@@ -69,7 +69,7 @@ nav a:hover{color:var(--latte)}
 .overline{font:11px Estedad;letter-spacing:.22em;color:var(--latte);direction:ltr}
 .section h2{font-size:clamp(40px,5.4vw,70px);font-weight:600;line-height:1.45;margin:12px 0 0;letter-spacing:-.045em}
 .section-head p{max-width:330px;font-size:17px;line-height:2;color:var(--muted);margin:0}
-.gallery-section{background:var(--cream)}
+.gallery-section{background-color:#f1e6d8!important}
 .gallery-grid{display:grid;grid-template-columns:1.08fr .92fr 1fr;gap:18px;align-items:start}
 .gallery-card:nth-child(2){margin-top:76px}
 .gallery-card:nth-child(3){margin-top:32px}
@@ -80,7 +80,7 @@ nav a:hover{color:var(--latte)}
 .gallery-caption small{font:11px Estedad;color:var(--muted);direction:ltr;letter-spacing:.1em}
 .gallery-foot{display:flex;justify-content:space-between;align-items:center;margin-top:36px;color:var(--muted);font-size:14px}
 .gallery-foot a{color:var(--brown);border-bottom:1px solid var(--latte);padding-bottom:4px}
-.statement{background:var(--paper);display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:center}
+.statement{background-color:#e5d5c3!important;display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw;align-items:center}
 .statement-art{height:550px;position:relative}
 .statement-art img{width:82%;height:100%;object-fit:cover;position:relative;z-index:1}
 .statement-art:before{content:"";position:absolute;inset:30px 0 -25px 12%;border:1px solid var(--latte)}
@@ -99,10 +99,10 @@ nav a:hover{color:var(--latte)}
 .value b{font:italic 34px Estedad;color:var(--gold);display:block;margin-bottom:14px}
 .value h3{font-size:22px;font-weight:400;margin:0 0 9px}
 .value p{font-size:15px;color:#c8b7a5;line-height:1.9;margin:0}
-.contact{background:var(--cream);display:grid;grid-template-columns:1fr .8fr;gap:8vw;align-items:center}
+.contact{background-color:#f1e6d8!important;display:grid;grid-template-columns:1fr .8fr;gap:8vw;align-items:center}
 .contact h2{font-size:clamp(44px,6vw,78px);font-weight:600;line-height:1.45;margin:14px 0 22px}
 .contact p{font-size:18px;line-height:2.2;color:var(--muted);max-width:520px}
-.contact-panel{background:var(--paper);padding:38px;position:relative}
+.contact-panel{background-color:#e5d5c3!important;padding:38px;position:relative}
 .contact-panel:before{content:"";position:absolute;inset:12px;border:1px solid #c9b7a8;pointer-events:none}
 .contact-panel>*{position:relative}
 .contact-panel h3{font-size:26px;font-weight:400;margin:0 0 15px}
@@ -121,7 +121,7 @@ footer{background:#33241d;color:var(--cream);padding:55px 8vw 24px}
 .reveal.show{opacity:1;transform:none}
 @media(max-width:900px){header{padding:0 5vw}nav{gap:18px}.hero{padding-inline:6vw;gap:3vw}.hero-art{min-height:440px}.hero-photo{height:430px}.section{padding:85px 6vw}.statement{gap:6vw}.statement-art{height:450px}}
 @media(max-width:700px){
- header{height:72px}.menu-btn{display:block}nav{display:none;position:absolute;top:71px;right:0;left:0;background:var(--cream);padding:22px 7vw 26px;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #38291f12}nav.open{display:flex}.nav-cta{text-align:center}
+ header{background-color:#f1e6d8;height:72px}.menu-btn{display:block}nav{display:none;position:absolute;top:71px;right:0;left:0;background:var(--cream);padding:22px 7vw 26px;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #38291f12}nav.open{display:flex}.nav-cta{text-align:center}
  .hero{grid-template-columns:1fr;padding:54px 7vw 56px;gap:20px;min-height:auto}.hero h1{font-size:clamp(56px,13vw,84px);margin:22px 0}.hero-copy p{font-size:17px}.hero-art{min-height:0;padding:15px 10px 30px}.hero-photo{width:88%;height:390px}.photo-stamp{right:-2px;bottom:4px}.vertical-note{left:-2px}.hero-meta{margin-top:37px;gap:24px}
  .section{padding:76px 7vw}.section-head{display:block;margin-bottom:35px}.section-head p{margin-top:15px}.gallery-grid{grid-template-columns:1fr 1fr;gap:13px}.gallery-card:nth-child(2),.gallery-card:nth-child(3){margin-top:0}.gallery-card:nth-child(3){grid-column:1/-1;width:76%;margin:12px auto 0}.gallery-image{height:clamp(220px,58vw,340px)}.gallery-foot{align-items:flex-start;gap:15px;flex-direction:column}
  .statement{grid-template-columns:1fr;gap:48px}.statement-art{height:390px;width:83%;margin:auto}.statement-art img{width:88%}.statement-art:after{font-size:130px;bottom:-40px}.statement-copy h2{font-size:48px;line-height:1.5}
